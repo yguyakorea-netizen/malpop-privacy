@@ -4,4 +4,4 @@ Public privacy policy page for **말팝 / MalPop** (`kr.onvia.malpop`), served v
 
 - Live: https://yguyakorea-netizen.github.io/malpop-privacy/
 - Policy: `index.html` (한국어 + English, KO/EN toggle)
-- Contact: yguyakorea@gmail.com
+- Contact: onviatrading365@gmail.com
